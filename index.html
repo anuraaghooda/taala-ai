@@ -208,6 +208,7 @@
   .stat-label {
     font-size: 0.8125rem; color: var(--muted);
     margin-top: 4px; font-weight: 400;
+    max-width: 210px; margin-inline: auto;
   }
 
   @keyframes fadeUp {
@@ -672,6 +673,7 @@
     font-size: 0.875rem;
   }
 
+  footer { flex-wrap: wrap; gap: 12px 28px; }
   footer a { color: #6b7280; text-decoration: none; }
   footer a:hover { color: white; }
 
@@ -693,6 +695,7 @@
   }
 
   @media (max-width: 600px) {
+    footer { flex-direction: column; align-items: flex-start; gap: 10px; }
     .steps-wrapper { grid-template-columns: 1fr; }
     .nav-links { display: none; }
     .hero-actions { flex-direction: column; width: 100%; }
@@ -775,7 +778,7 @@
     <span data-i18n="badge">Born from a Columbia Business School discussion · Now Taking Assessments</span>
   </div>
   <h1 data-i18n="h1">AI risk reviews for <em>small AI companies</em></h1>
-  <p class="hero-sub"><span data-i18n="hero_sub">Find the compliance gaps in your AI system before a regulator, customer, or lawsuit does — in 5 business days, at a fixed price. No code changes required.</span></p>
+  <p class="hero-sub"><span data-i18n="hero_sub">Find the risk gaps in your AI system before a regulator, customer, or lawsuit does — in 5 business days, at a fixed price. No code changes required.</span></p>
   <div class="hero-actions">
     <a href="https://tally.so/r/gDgPY1" target="_blank" class="btn-primary">
       <span data-i18n="hero_btn_submit">Submit for Review</span>
@@ -798,8 +801,8 @@
       <div class="stat-label"><span data-i18n="stat3_label">In the Assessment Framework</span></div>
     </div>
     <div class="stat-item">
-      <div class="stat-num"><span data-i18n="stat4_num">Aug '26</span></div>
-      <div class="stat-label"><span data-i18n="stat4_label">EU AI Act Transparency Rules In Force Since</span></div>
+      <div class="stat-num"><span data-i18n="stat4_num">Dec '27</span></div>
+      <div class="stat-label"><span data-i18n="stat4_label">EU AI Act High-Risk Rules Begin (Most Stand-Alone Systems)</span></div>
     </div>
   </div>
 </section>
@@ -836,7 +839,7 @@
 <section class="problem-section" id="problem">
   <div class="reveal">
     <div class="section-label"><span data-i18n="pb_label">The Problem</span></div>
-    <h2><span data-i18n="pb_h2">One undocumented gap can cost more than your entire compliance budget.</span></h2>
+    <h2><span data-i18n="pb_h2">One undocumented gap can cost more than your entire legal budget.</span></h2>
     <p class="section-intro"><span data-i18n="pb_intro">Most teams deploying AI can't prove where their training data came from, whether they own their outputs, or which rules apply to them. That gap stays invisible until it becomes a fine, a lost deal, or a lawsuit.</span></p>
   </div>
   <div class="problem-grid reveal">
@@ -853,7 +856,7 @@
     <div class="problem-card">
       <div class="problem-icon">🌐</div>
       <h3><span data-i18n="pb3_h">Regulatory Fines</span></h3>
-      <p><span data-i18n="pb3_p">EU AI Act penalties reach up to €35M or 7% of global annual turnover for the most serious violations, and the Act can apply to US companies whose AI is used in the EU. Knowing which obligations apply to you is the first step.</span></p>
+      <p><span data-i18n="pb3_p">EU AI Act penalties reach up to €35M or 7% of global annual turnover for the most serious violations (prohibited AI practices), and the Act can apply to US companies whose AI is used in the EU. Knowing which obligations apply to you is the first step.</span></p>
     </div>
     <div class="problem-card">
       <div class="problem-icon">🔍</div>
@@ -941,7 +944,7 @@
   <div class="reveal">
     <div class="section-label"><span data-i18n="so_label">Sample Output</span></div>
     <h2><span data-i18n="so_h2">What you receive after analysis.</span></h2>
-    <p class="section-intro"><span data-i18n="so_intro">A structured compliance report with actionable risk breakdown and generated legal artifacts.</span></p>
+    <p class="section-intro"><span data-i18n="so_intro">A structured risk report with actionable risk breakdown and generated legal artifacts.</span></p>
   </div>
   <p class="lang-fr-only fr-note">Les rapports sont remis en anglais, avec une version française disponible sur demande. Cet exemple est traduit à titre indicatif.</p>
   <div class="output-demo reveal">
@@ -949,10 +952,10 @@
       <span class="dot-r"></span>
       <span class="dot-y"></span>
       <span class="dot-g"></span>
-      <span class="output-title"><span data-i18n="so_0">Taala Compliance Report — Sample Output</span></span>
+      <span class="output-title"><span data-i18n="so_0">Taala Risk Report — Sample Output</span></span>
     </div>
     <div class="output-body">
-      <div class="output-section-title"><span data-i18n="so_1">Compliance Summary</span></div>
+      <div class="output-section-title"><span data-i18n="so_1">Risk Summary</span></div>
       <div class="risk-overall">
         <span style="font-weight:500;font-size:.9rem;"><span data-i18n="so_4">Overall Risk Level:</span></span>
         <span class="risk-badge risk-medium"><span data-i18n="so_bMedium">Medium</span></span>
@@ -995,7 +998,7 @@
       <div class="artifact-row">
         <div class="artifact-icon">📄</div>
         <div>
-          <div class="artifact-name"><span data-i18n="so_13">Compliance Summary (PDF)</span></div>
+          <div class="artifact-name"><span data-i18n="so_13">Risk Summary (PDF)</span></div>
           <div class="artifact-desc"><span data-i18n="so_14">Executive overview of identified risks and key findings.</span></div>
         </div>
       </div>
@@ -1037,7 +1040,7 @@
       <div class="featured-label"><span data-i18n="pc_featured">Available Now</span></div>
       <div class="price-tag"><span data-i18n="pc_tag">🔍 Per-Assessment</span></div>
       <div class="price-amount"><span data-i18n="pc_price">$2,500</span></div>
-      <p class="price-desc"><span data-i18n="pc_p1">One-time structured compliance report covering IP provenance, copyright exposure, EU AI Act regulatory mapping, and audit readiness. Delivered in 5 business days.</span></p>
+      <p class="price-desc"><span data-i18n="pc_p1">One-time structured risk report covering IP provenance, copyright exposure, EU AI Act regulatory mapping, and audit readiness. Delivered in 5 business days.</span></p>
       <p class="price-desc" style="margin-top:10px;color:#7b9cff;font-weight:500;"><span data-i18n="pc_p2">Early client offer: $1,250 in exchange for a testimonial — available for our first few clients.</span></p>
       <p class="price-desc" style="margin-top:10px;color:#7b9cff;font-weight:500;"><span data-i18n="pc_p3">A few free pilot assessments are also open to early AI teams. Request one when you submit.</span></p>
       <p class="price-desc" style="margin-top:10px;"><span data-i18n="pc_lang">Reports are delivered in English. A French version is available on request.</span></p>
@@ -1061,7 +1064,7 @@
     </div>
     <div class="roadmap-item now">
       <div class="roadmap-dot"></div>
-      <div class="roadmap-period"><span data-i18n="rm2_period">Now</span></div>
+      <div class="roadmap-period"><span data-i18n="rm2_period">Now · Q1 2027</span></div>
       <h4><span data-i18n="rm2_h">First Pilots</span></h4>
       <p><span data-i18n="rm2_p">MVP complete, opening first pilot and early-client assessments</span></p>
     </div>
@@ -1073,7 +1076,7 @@
     </div>
     <div class="roadmap-item">
       <div class="roadmap-dot"></div>
-      <div class="roadmap-period">2027</div>
+      <div class="roadmap-period"><span data-i18n="rm4_period">Goal · 2027</span></div>
       <h4><span data-i18n="rm4_h">Platform v1</span></h4>
       <p><span data-i18n="rm4_p">Automate the assessment workflow and expand EU AI Act coverage</span></p>
     </div>
@@ -1106,7 +1109,7 @@
     <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.75rem;">
       <div style="font-size:1.5rem;margin-bottom:0.75rem;">⚡</div>
       <div style="font-weight:600;margin-bottom:0.5rem;"><span data-i18n="wy4_h">Speed</span></div>
-      <p style="color:var(--text-secondary);font-size:0.95rem;line-height:1.7;"><span data-i18n="wy4_p">A full compliance review delivered in 5 business days. Building the same output internally requires expertise across IP law, copyright, and EU AI Act compliance — simultaneously.</span></p>
+      <p style="color:var(--text-secondary);font-size:0.95rem;line-height:1.7;"><span data-i18n="wy4_p">A full risk review delivered in 5 business days. Building the same output internally requires expertise across IP law, copyright, and EU AI Act requirements — simultaneously.</span></p>
     </div>
   </div>
 
@@ -1150,6 +1153,7 @@
   <a href="https://www.instagram.com/ai.taala" target="_blank" rel="noopener">Instagram</a>
   <a href="https://www.linkedin.com/company/ai-taala" target="_blank" rel="noopener">LinkedIn</a>
   <a href="mailto:hello@taala.ai">hello@taala.ai</a>
+  <span style="white-space:nowrap">© <span id="yr">2027</span> Taala AI</span>
 </footer>
 
 <script>
@@ -1165,7 +1169,7 @@
   "nav_cta": "Commencer",
   "badge": "Née d'une discussion à Columbia Business School · Évaluations désormais ouvertes",
   "h1": "Évaluations des risques liés à l'IA pour les <em>petites entreprises d'IA</em>",
-  "hero_sub": "Identifiez les lacunes de conformité de votre système d'IA avant qu'un régulateur, un client ou un procès ne le fasse, en 5 jours ouvrables, à prix fixe. Aucune modification de code requise.",
+  "hero_sub": "Identifiez les risques et les lacunes de documentation de votre système d'IA avant qu'un régulateur, un client ou un procès ne le fasse, en 5 jours ouvrables, à prix fixe. Aucune modification de code requise.",
   "hero_btn_submit": "Soumettre pour évaluation",
   "how_label_and_btn": "Comment ça marche",
   "hero_note": "Taala fournit une évaluation des risques à titre informatif. Il ne s'agit ni d'un avis juridique ni d'une certification de conformité.",
@@ -1174,19 +1178,19 @@
   "stat2_num": "1 250 $",
   "stat2_label": "Tarif pour les premiers clients",
   "stat3_label": "Dans le cadre d'évaluation",
-  "stat4_num": "Août 2026",
-  "stat4_label": "Règles de transparence de l'AI Act européen en vigueur depuis",
+  "stat4_num": "Déc. 2027",
+  "stat4_label": "Début des règles « haut risque » de l'AI Act européen (la plupart des systèmes autonomes)",
   "ov_label": "Aperçu",
   "ov_h2": "Découvrez-le en moins d'une minute.",
   "pb_label": "Le problème",
-  "pb_h2": "Une seule lacune non documentée peut coûter plus cher que tout votre budget de conformité.",
+  "pb_h2": "Une seule lacune non documentée peut coûter plus cher que tout votre budget juridique.",
   "pb_intro": "La plupart des équipes qui déploient de l'IA ne peuvent pas prouver d'où viennent leurs données d'entraînement, si elles possèdent leurs résultats, ni quelles règles s'appliquent à elles. Cette lacune reste invisible jusqu'à ce qu'elle devienne une amende, un contrat perdu ou un procès.",
   "pb1_h": "Contrats d'entreprise bloqués",
   "pb1_p": "Les acheteurs d'entreprise demandent de plus en plus d'où viennent vos données d'entraînement. Sans réponse, les achats se bloquent et le contrat revient à un concurrent qui peut répondre.",
   "pb2_h": "Litiges en droit d'auteur",
   "pb2_p": "Les tribunaux se prononcent activement sur l'entraînement et les résultats de l'IA. Repérer vous-même une exposition coûte une revue ; si c'est un titulaire de droits qui la trouve, cela coûte un procès.",
   "pb3_h": "Sanctions réglementaires",
-  "pb3_p": "Les sanctions prévues par l'AI Act européen peuvent atteindre 35 M€ ou 7 % du chiffre d'affaires annuel mondial pour les infractions les plus graves, et le règlement peut s'appliquer aux entreprises américaines dont l'IA est utilisée dans l'UE. Savoir quelles obligations s'appliquent à vous est la première étape.",
+  "pb3_p": "Les sanctions prévues par l'AI Act européen peuvent atteindre 35 M€ ou 7 % du chiffre d'affaires annuel mondial pour les infractions les plus graves (pratiques d'IA interdites), et le règlement peut s'appliquer aux entreprises américaines dont l'IA est utilisée dans l'UE. Savoir quelles obligations s'appliquent à vous est la première étape.",
   "pb4_h": "Audits et due diligence échoués",
   "pb4_p": "Investisseurs, acquéreurs et auditeurs attendent une documentation que vous n'avez peut-être pas. Les lacunes découvertes tard retardent les levées de fonds, font baisser les valorisations et coûtent bien plus à corriger sous pression.",
   "hw_h2": "De la soumission à un rapport de risques clair en quatre étapes.",
@@ -1231,12 +1235,13 @@
   "rm1_period": "Terminé",
   "rm1_h": "Fondations",
   "rm1_p": "Concept produit, démonstration en ligne, site web et cadre de propriété intellectuelle définis",
-  "rm2_period": "Maintenant",
+  "rm2_period": "Maintenant · T1 2027",
   "rm2_h": "Premiers pilotes",
   "rm2_p": "MVP terminé ; ouverture des premiers pilotes et des évaluations pour les premiers clients",
   "rm3_period": "Ensuite",
   "rm3_h": "Premières études de cas",
   "rm3_p": "Réaliser les premières évaluations et partager les résultats avec l'accord des clients",
+  "rm4_period": "Objectif · 2027",
   "rm4_h": "Plateforme v1",
   "rm4_p": "Automatiser le processus d'évaluation et élargir la couverture de l'AI Act européen",
   "wy_label": "Pourquoi Taala",
@@ -1249,7 +1254,7 @@
   "wy3_h": "Responsabilité",
   "wy3_p": "Chaque rapport Taala est relu par un analyste humain : l'analyse a donc un auteur identifié. Une conversation avec ChatGPT n'en a pas. Cela compte quand des régulateurs ou des clients posent des questions.",
   "wy4_h": "Rapidité",
-  "wy4_p": "Une revue de conformité complète remise en 5 jours ouvrables. Produire le même résultat en interne exige simultanément une expertise en droit de la propriété intellectuelle, en droit d'auteur et en conformité à l'AI Act européen.",
+  "wy4_p": "Une revue complète des risques remise en 5 jours ouvrables. Produire le même résultat en interne exige simultanément une expertise en droit de la propriété intellectuelle, en droit d'auteur et sur les exigences de l'AI Act européen.",
   "fd_label": "Fondateur",
   "fd_h2": "Créé par quelqu'un qui a posé la bonne question.",
   "fd_role": "Fondateur et CEO, Taala.ai",
@@ -1261,8 +1266,8 @@
   "cta_btn1": "Soumettre pour évaluation →",
   "cta_btn2": "Nous contacter",
   "ft_born": "Fondé par un diplômé de Columbia University",
-  "so_0": "Rapport de conformité Taala — Exemple de livrable",
-  "so_1": "Synthèse de conformité",
+  "so_0": "Rapport de risques Taala — Exemple de livrable",
+  "so_1": "Synthèse des risques",
   "so_2": "Détail des risques",
   "so_3": "Documents générés",
   "so_4": "Niveau de risque global :",
@@ -1274,7 +1279,7 @@
   "so_10": "Similarité potentielle entre les données d'entraînement et des œuvres protégées.",
   "so_11": "Exigences réglementaires applicables identifiées ; documentation complémentaire requise.",
   "so_12": "Documentation actuelle insuffisante pour un audit externe ou une revue juridique.",
-  "so_13": "Synthèse de conformité (PDF)",
+  "so_13": "Synthèse des risques (PDF)",
   "so_14": "Vue d'ensemble des risques identifiés et des principaux constats.",
   "so_15": "Piste d'audit et hypothèses",
   "so_16": "Document décrivant le périmètre de l'analyse, les éléments examinés et les hypothèses clés.",
@@ -1314,6 +1319,9 @@
     const want = (q === 'fr' || q === 'en') ? q : saved;
     if (want === 'fr') setLang('fr');
   })();
+
+  // Footer year: never earlier than 2027, then follows the calendar
+  (function(){ const y = document.getElementById('yr'); if (y) y.textContent = Math.max(2027, new Date().getFullYear()); })();
 
   // Scroll reveal
   const reveals = document.querySelectorAll('.reveal');
